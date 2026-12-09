@@ -10,12 +10,13 @@
 
 ---
 
-
+<br>
 
 > « La kamatophobie n'est pas un défaut de l'organisme ou morale, mais un moteur adaptatif : face au coût de l'action, le vivant produit des stratégies d'évitement — de l'invention de l'outil jusqu'au vice. »
 
-*Trace d'une recherche autour d'un mot manquant, des impasses qui y ont mené et du personnage né de cette réflexion.*
+<sub> *Trace d'une recherche autour d'un mot manquant, des impasses qui y ont mené et du personnage né de cette réflexion.* </sub>
 
+<br>
 
 L'être humain est programmé pour **l'économie d'énergie**. D'un point de vue évolutif, notre cerveau et notre corps cherchent à dépenser le moins de calories possible pour assurer notre survie, sauf en cas de nécessité ou de récompense immédiate. Cette tendance naturelle à la facilité, souvent perçue à tort comme de la paresse, découle d'un héritage biologique. Par ailleurs, dès que le coût d'une action semble trop élevé, le cerveau tend à contourner l'obstacle en mettant en place diverses stratégies d'évitement, allant de **l'externalisation de l'effort** (invention d'outils ou délégation de tâches) à **l'effort de substitution** (procrastination ou raccourcis).
 
@@ -24,6 +25,8 @@ Pour combler ce vide lexical sans confusion morale ni médicale, il manquait un 
 
 Forgé à partir du grec ancien **κάματος** (*kámatos*) et de **φόβος** (*phóbos*), ce terme fait office de concept-outil : en plus de cadrer un comportement type régi par la physique, il évite d'avoir à répéter *« l'aversion biologique à la dépense énergétique »* à chaque paragraphe.
 
+<br>
+<br>
 
 ---
 
@@ -49,6 +52,8 @@ Désigne la peur, l'effroi, ainsi que le mouvement de fuite ou de recul face à 
 
 > *« Tu n'es pas paresseux, tu es juste kamatophobe : ton cerveau préfère ranger tout ton bureau plutôt que d'attaquer ce dossier complexe. »*
 
+<br>
+
 **kamatophobie** `\ka.ma.tɔ.fɔ.bi\` *n.f.*  
 Réflexe biologique fondamental par lequel un organisme rejette ou contourne la dépense énergétique d'une action, générant aussi bien l'invention d'outils que la ruse ou la procrastination.
 
@@ -60,12 +65,16 @@ Réflexe biologique fondamental par lequel un organisme rejette ou contourne la 
 
 <sub>Note : Appliqué aux sphères psychologique et sociale, le concept éclaire des comportements ou des stratégies d'évitement comme la neutralité de confort, le silence stratégique ou l'avarice énergétique face au conflit.</sub>
 
+<br>
+
 **kamatophile** `\ka.ma.tɔ.fil\` *adj. et n.*  
 Qui recherche volontairement ou est attiré par le coût énergétique, la friction et la dépense physique ou cognitive d'une action, indépendamment de toute recherche de douleur ou d'utilité.
 
 > *« Par pure kamatophilie, il a refusé d'utiliser le logiciel d'automatisation et a préféré recalculer chaque donnée à la main pendant toute la nuit : seul le poids réel de l'effort l'intéresse. »*
 
 <sub>Note : En résumé, le français sait nommer celui qui travaille (ergophile), celui qui souffre (algophile) ou celui qui endure (ascète), mais il n'avait pas de mot neutre pour désigner celui qui aime le coût de l'effort lui-même. En somme, kamatophile n'a aucun équivalent exact en français, car tous les mots existants réduisent l'effort à une vertu morale, une obsession du travail ou une recherche de douleur — jamais au goût pur de la dépense énergétique.</sub>
+
+<br>
 
 **kamato** `\ka.ma.to\` *n.m.*  
 1. Action, tâche ou situation (un effort physique, cognitif, émotionnel ou social) exigeant une dépense énergétique relativement élevée et que l'organisme tend naturellement à éviter.
@@ -82,10 +91,15 @@ Qui recherche volontairement ou est attiré par le coût énergétique, la frict
 
 <sub>Note : Le mot kamato est pensé comme un objet d'expérience (un substantif qualitatif, comme « une corvée », « un casse-tête » ou « un fardeau »).</sub>
 
+<br>
 
 ### Philosophie — Un moteur neutre : entre génie et vice
 
+<br>
+
 En 1947, l'industriel Clarence E. Bleicher déclarait : *« Quand j'ai un travail difficile à faire et qu'il n'y a pas de moyen facile de le faire, j'y mets un homme paresseux, et au bout de 10 jours, il aura trouvé un moyen facile de le faire. »*
+
+<br>
 
 Sans en avoir encore le nom, les stratagèmes relatés dans cette anecdote historique illustraient déjà, et de manière empirique, la **kamatophobie**. Un moteur à double tranchant qui, selon la direction que l'on prend, peut produire deux types de résultats :
 
@@ -94,10 +108,14 @@ Sans en avoir encore le nom, les stratagèmes relatés dans cette anecdote histo
 
 Ces deux versants de la kamatophobie montrent qu'elle n'est, dans l'absolu, **ni bonne ni mauvaise** : c'est une énergie brute capable de servir l'innovation aussi bien que le vice. Mais encore, une même ruse kamatophobe peut être perçue à la fois comme un progrès et comme une dérive. Dans le *Phèdre*, Platon critiquait déjà l'invention de l'écriture — pourtant pilier de la civilisation — en l'accusant d'être un raccourci technique encourageant la paresse de l'esprit et l'oubli, au détriment de l'effort réel de mémoire.
 
+<br>
+<br>
 
 ---
 
 ## FORMULE de dérivation lexicale (Matrice générative)
+
+<br>
 
 De *kamatophobe* découle naturellement un premier cercle de termes proches (*kamatophobie*, *kamatophile*, *kamatophilie*). Dès lors que l'on replace la racine *kamato-* au centre, un nouveau cercle plus vaste se trace (*kamatonomie*, *kamatocratie*, *kamatisme*, ...).
 
@@ -110,6 +128,8 @@ Plutôt que d'entamer une chasse aux combinaisons et de dresser une liste interm
 *( simplifiée : `Pⁿ [ kamato + Sᵐ ] ⟹ X` )*
 
 </div>
+
+<br>
 
 ### Légende
 
@@ -136,6 +156,7 @@ Plutôt que d'entamer une chasse aux combinaisons et de dresser une liste interm
 * `n = 1, m = 1` ⟹ **superkamatophobe…**
 * `n = 1, m = 2` ⟹ **hyperkamatophobicité…**
 
+<br>
 
 ### Tableau (exhaustif)
 
@@ -149,6 +170,8 @@ Plutôt que d'entamer une chasse aux combinaisons et de dresser une liste interm
 
 <sub>Note sur la graphie (K / C) : Selon les règles classiques de transcription du grec ancien en français, le kappa (κ) devient traditionnellement un C devant un a (ce qui donnerait camato-, camatophobe). Le choix du K est volontaire : en plus de préserver la parenté directe avec la figure de Kamatos, par un jeu d'ironie performative (dans la logique du cratylisme), cette graphie non francisée impose au lecteur l'effort d'appréhension culturelle que le kamatophobe cherche précisément à fuir. En effet, l'attaque en K suivie de -amato évoque des résonances lexicales, rythmiques et morphologiques étrangères, créant une silhouette graphique et sonore hybride. La variante francisée en C (camatophobe, camatophobie) est toutefois actée dès aujourd'hui en cas d'adaptation par l'usage.</sub>
 
+<br>
+<br>
 
 ---
 
@@ -159,3 +182,7 @@ Pour faire vivre cette réflexion autrement que par des définitions, ce concept
 Portant littéralement le nom de ce qu'il redoute, il incarne un individu qui rejette l'effort au point d'en faire une ligne de conduite — chaque obstacle de sa journée est un *kamato*.
 
 L'objectif de ce récit est de voir jusqu'où cette logique le mène, en faisant de son parcours une définition vivante de la kamatophobie.
+
+<br>
+<br>
+<br>
