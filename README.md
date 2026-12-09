@@ -72,7 +72,7 @@ Qui recherche volontairement ou est attiré par le coût énergétique, la frict
 
 > *« Par pure kamatophilie, il a refusé d'utiliser le logiciel d'automatisation et a préféré recalculer chaque donnée à la main pendant toute la nuit : seul le poids réel de l'effort l'intéresse. »*
 
-<sub>Note : En résumé, le français sait nommer celui qui travaille (ergophile), celui qui souffre (algophile) ou celui qui endure (ascète), mais il n'avait pas de mot neutre pour désigner celui qui aime le coût de l'effort lui-même. En somme, kamatophile n'a aucun équivalent exact en français, car tous les mots existants réduisent l'effort à une vertu morale, une obsession du travail ou une recherche de douleur — jamais au goût pur de la dépense énergétique.</sub>
+<sub>Note : En résumé, le français sait nommer celui qui travaille (ergophile), celui qui souffre (algophile) ou celui qui endure (ascète), mais il n'avait pas de mot neutre pour désigner celui qui aime le coût de l'effort lui-même. Finalement, kamatophile n'a aucun équivalent exact en français, car tous les mots existants réduisent l'effort à une vertu morale, une obsession du travail ou une recherche de douleur — jamais au goût pur de la dépense énergétique.</sub>
 
 <br>
 
