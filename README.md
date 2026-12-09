@@ -117,7 +117,7 @@ Ces deux versants de la kamatophobie montrent qu'elle n'est, dans l'absolu, **ni
 
 <br>
 
-De *kamatophobe* découle naturellement un premier cercle de termes proches (*kamatophobie*, *kamatophile*, *kamatophilie*). Dès lors que l'on replace la racine *kamato-* au centre, un nouveau cercle plus vaste se trace (*kamatonomie*, *kamatocratie*, *kamatisme*, ...).
+De *kamatophobe* découle naturellement un premier cercle de termes proches (*kamatophobie*, *kamatophile*, *kamatophilie*). Dès lors que l'on re place la racine *kamato-* au centre, un nouveau cercle plus vaste se trace (*kamatonomie*, *kamatocratie*, *kamatisme*, ...).
 
 Plutôt que d'entamer une chasse aux combinaisons et de dresser une liste interminable, cette matrice pose la règle d'englobement permettant de générer l'ensemble de la famille lexicale :
 
