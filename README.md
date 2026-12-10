@@ -123,9 +123,9 @@ Plutôt que d'entamer une chasse aux combinaisons et de dresser une liste interm
 
 <div align="center">
 
-### `Pⁿ [ kamato + S1 + Sᵐ ] ⟹ X`
+### `Pn [ kamato + S1 + Sm ] ⟹ X`
 
-*( simplifiée : `Pⁿ [ kamato + Sᵐ ] ⟹ X` )*
+*( simplifiée : `Pn [ kamato + Sm ] ⟹ X` )*
 
 </div>
 
@@ -133,23 +133,23 @@ Plutôt que d'entamer une chasse aux combinaisons et de dresser une liste interm
 
 ### Légende
 
-* **`P^n` (`n ≥ 0`) :** De zéro à *n* préfixes empilés appliqués par distributivité sur l'ensemble du mot (ex. : `∅` , `super-` , `hyper-` , `a-` , `néo-` …).
+* **`Pn` (`n ≥ 0`) :** De zéro à *n* préfixes empilés appliqués par distributivité sur l'ensemble du mot (ex. : `∅` , `super-` , `hyper-` , `a-` , `néo-` …).
 * **`kamato` :** Racine invariable issue du grec ancien *kámatos* (le coût physique ou cognitif de l'effort) — avec élision naturelle du *-o* final devant un suffixe commençant par une voyelle.
 * **`S1` :** Premier suffixe, qui fixe l'axe sémantique principal (ex. : `∅` , `-phobe` , `-phobie` , `-phile` , `-philie` , `-nomie` , `-génie` , `-cratie` , `-isme` , `-ique` …).
-* **`S^m` (`m ≥ 0`) :** De zéro à *m* suffixes empilés modulant la portée grammaticale (ex. : `∅` , `-ique` , `-icité` , `-isation` , `-ment` …).
+* **`Sm` (`m ≥ 0`) :** De zéro à *m* suffixes empilés modulant la portée grammaticale (ex. : `∅` , `-ique` , `-icité` , `-isation` , `-ment` …).
 * **`⟹ X` :** La définition sémantique qui découle logiquement de l'assemblage.
 
 
 ### Application (exemple)
 
-*( formule complète : `Pⁿ [ kamato + S1 + Sᵐ ] ⟹ X` )*
+*( formule complète : `Pn [ kamato + S1 + Sm ] ⟹ X` )*
 
 * `∅ [ kamato + phobe + ∅ ]` ⟹ **kamatophobe**
 * `∅ [ kamato + cratie + ique ]` ⟹ **kamatocratique**
 * `∅ [ kamato + ique + ∅ ]` ⟹ **kamatique**
 * `hyper- [ kamato + phobie + icité ]` ⟹ **hyperkamatophobicité**
 
-*( formule simplifiée : `Pⁿ [ kamato + Sᵐ ] ⟹ X` )*
+*( formule simplifiée : `Pn [ kamato + Sm ] ⟹ X` )*
 
 * `n = 0, m = 0` ⟹ **kamato**
 * `n = 0, m = 1` ⟹ **kamatophobe, kamatisme, kamatique…**
