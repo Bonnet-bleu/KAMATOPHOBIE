@@ -106,7 +106,7 @@ Sans en avoir encore le nom, les stratagèmes relatés dans cette anecdote histo
 * **Le "versant créatif" (l'ingéniosité et l'outil) :** la recherche d'économie d'énergie et d'efficacité est l'un des moteurs qui pousse l'humain à développer la roue, l'écriture, les chemins de fer, le taylorisme, l'automatisation et l'IA — autant d'inventions qui réduisent ou remplacent l'effort physique et cognitif.
 * **Le "versant vicieux" (la malhonnêteté et le méfait) :** lorsque ce rejet de l'effort se coupe de toute éthique, ce même mécanisme devient le moteur de la triche, du vol, de la fraude, du bâclage ou de la manipulation — autant de moyens d'obtenir la récompense sans en avoir à payer le prix.
 
-Ces deux versants de la kamatophobie montrent qu'elle n'est, dans l'absolu, **ni bonne ni mauvaise** : c'est une énergie brute capable de servir l'innovation aussi bien que le vice. Mais encore, une même ruse kamatophobe peut être perçue à la fois comme un progrès et comme une dérive. Dans le *Phèdre*, Platon critiquait déjà l'invention de l'écriture — pourtant pilier de la civilisation — en l'accusant d'être un raccourci technique encourageant la paresse de l'esprit et l'oubli, au détriment de l'effort réel de mémoire.
+Ces deux versants de la kamatophobie montrent qu'elle n'est, dans l'absolu, **ni bonne ni mauvaise** : c'est une énergie brute capable de servir l'innovation aussi bien que le vice. Mais encore, une même ruse kamatophobe peut être perçue à la fois comme un **progrès** et comme une **dérive**. Dans le *Phèdre*, Platon critiquait déjà l'invention de l'écriture — pourtant pilier de la civilisation — en l'accusant d'être un raccourci technique encourageant la paresse de l'esprit et l'oubli, au détriment de l'effort réel de mémoire.
 
 <br>
 <br>
