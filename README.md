@@ -63,7 +63,9 @@ Réflexe biologique fondamental par lequel un organisme rejette ou contourne la 
 >
 > *« Passer trois heures à peaufiner la police d’un document pour repousser le moment d’en rédiger le contenu n’est pas de la rigueur, c’est de la kamatophobie déguisée en perfectionnisme : en réalité, le coût psychique et émotionnel élevé de l’échec ou du jugement motive la peur et la fuite. »*
 
-<sub>Note : Appliqué aux sphères psychologique et sociale, le concept éclaire des comportements ou des stratégies d'évitement comme la neutralité de confort, le silence stratégique ou l'avarice énergétique face au conflit.</sub>
+<details>
+<summary><sub><strong>Note :</strong></sub></summary> <sub>Appliqué aux sphères psychologique et sociale, le concept éclaire des comportements ou des stratégies d'évitement comme la neutralité de confort, le silence stratégique ou l'avarice énergétique face au conflit.</sub>
+</details>
 
 <br>
 
@@ -72,7 +74,9 @@ Qui recherche volontairement ou est attiré par le coût énergétique, la frict
 
 > *« Par pure kamatophilie, il a refusé d'utiliser le logiciel d'automatisation et a préféré recalculer chaque donnée à la main pendant toute la nuit : seul le poids réel de l'effort l'intéresse. »*
 
-<sub>Note : En résumé, le français sait nommer celui qui travaille (ergophile), celui qui souffre (algophile) ou celui qui endure (ascète), mais il n'avait pas de mot neutre pour désigner celui qui aime le coût de l'effort lui-même. Finalement, kamatophile n'a aucun équivalent exact en français, car tous les mots existants réduisent l'effort à une vertu morale, une obsession du travail ou une recherche de douleur — jamais au goût pur de la dépense énergétique.</sub>
+<details>
+<summary><sub><strong>Note :</strong></sub></summary> <sub>En résumé, le français sait nommer celui qui travaille (ergophile), celui qui souffre (algophile) ou celui qui endure (ascète), mais il n'avait pas de mot neutre pour désigner celui qui aime le coût de l'effort lui-même. Finalement, kamatophile n'a aucun équivalent exact en français, car tous les mots existants réduisent l'effort à une vertu morale, une obsession du travail ou une recherche de douleur — jamais au goût pur de la dépense énergétique.</sub>
+</details>
 
 <br>
 
@@ -89,7 +93,9 @@ Qui recherche volontairement ou est attiré par le coût énergétique, la frict
 
 > *« Le choix de cette organisation pour le déménagement fait exploser le compteur de kamatos ! Ça me motive pas du tout... On pourrait simplifier les manœuvres, non ? »*
 
-<sub>Note : Le mot kamato est pensé comme un objet d'expérience (un substantif qualitatif, comme « une corvée », « un casse-tête » ou « un fardeau »).</sub>
+<details>
+<summary><sub><strong>Note :</strong></sub></summary> <sub>Le mot kamato est pensé comme un objet d'expérience (un substantif qualitatif, comme « une corvée », « un casse-tête » ou « un fardeau »).</sub>
+</details>
 
 <br>
 
@@ -105,6 +111,7 @@ Sans en avoir encore le nom, les stratagèmes relatés dans cette anecdote histo
 
 * **Le "versant créatif" (l'ingéniosité et l'outil) :** la recherche d'économie d'énergie et d'efficacité est l'un des moteurs qui pousse l'humain à développer la roue, l'écriture, les chemins de fer, le taylorisme, l'automatisation et l'IA — autant d'inventions qui réduisent ou remplacent l'effort physique et cognitif.
 * **Le "versant vicieux" (la malhonnêteté et le méfait) :** lorsque ce rejet de l'effort se coupe de toute éthique, ce même mécanisme devient le moteur de la triche, du vol, de la fraude, du bâclage ou de la manipulation — autant de moyens d'obtenir la récompense sans en avoir à payer le prix.
+<br>
 
 Ces deux versants de la kamatophobie montrent qu'elle n'est, dans l'absolu, **ni bonne ni mauvaise** : c'est une énergie brute capable de servir l'innovation aussi bien que le vice. Mais encore, une même ruse kamatophobe peut être perçue à la fois comme un **progrès** et comme une **dérive**. Dans le *Phèdre*, Platon critiquait déjà l'invention de l'écriture — pourtant pilier de la civilisation — en l'accusant d'être un raccourci technique encourageant la paresse de l'esprit et l'oubli, au détriment de l'effort réel de mémoire.
 
