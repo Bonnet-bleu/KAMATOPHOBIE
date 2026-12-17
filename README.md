@@ -168,7 +168,12 @@ Plutôt que d'entamer une chasse aux combinaisons et de dresser une liste interm
 | **Superkamatophobe** *(adj. et n.)*<br>• **super-** : au-dessus, à l'extrême<br>• **kamato-** : effort, coût d'action<br>• **-phobe** : rejet, évitement | Qui pousse le mécanisme de rejet ou de contournement du coût énergétique d'une action à son paroxysme. | « Un superkamatophobe préférera dormir tout habillé pour gagner trois minutes le matin. » |
 | **Kamatique** *(adj. et n.f.)*<br>• **kamato-** : effort, coût d'action<br>• **-ique** : relatif à *(adj.)* / étude de *(n.)* | Relatif au mécanisme d'évitement du coût énergétique d'une action ou au principe du moindre effort *(en tant que nom : étude des coûts énergétiques et cognitifs d'une action)*. | « S'il n'a pas rendu les dix euros de trop que la caissière lui a donnés, ce n'est pas par malhonnêteté, mais parce qu'il était déjà bien avancé sur le chemin du retour. Ce n'est pas un problème moral, c'est une simple question kamatique : le coût du retour en arrière bloque le geste. » |
 
-<sub>Note sur la graphie (K / C) : Selon les règles classiques de transcription du grec ancien en français, le kappa (κ) devient traditionnellement un C devant un a (ce qui donnerait camato-, camatophobe). Le choix du K est volontaire : en plus de préserver la parenté directe avec la figure de Kamatos, par un jeu d'ironie performative (dans la logique du cratylisme), cette graphie non francisée impose au lecteur l'effort d'appréhension culturelle que le kamatophobe cherche précisément à fuir. En effet, l'attaque en K suivie de -amato évoque des résonances lexicales, rythmiques et morphologiques étrangères, créant une silhouette graphique et sonore hybride. La variante francisée en C (camatophobe, camatophobie) est toutefois actée dès aujourd'hui en cas d'adaptation par l'usage.</sub>
+<details>
+<summary><sub><strong>Note sur la graphie (K / C) :</strong></sub></summary> 
+<br>
+
+<sub>Selon les règles classiques de transcription du grec ancien en français, le *kappa* (κ) devient traditionnellement un **C** devant un **a** (ce qui donnerait *camato-*, *camatophobe*). Le choix du **K** est volontaire : en plus de préserver la parenté directe avec la figure de **Kamatos**, par un jeu d'ironie performative (dans la logique du cratylisme), cette graphie non francisée impose au lecteur l'effort d'appréhension culturelle que le kamatophobe cherche précisément à fuir. En effet, l'attaque en **K** suivie de *-amato* évoque des résonances lexicales, rythmiques et morphologiques étrangères, créant une silhouette graphique et sonore hybride. La variante francisée en **C** (*camatophobe*, *camatophobie*) est toutefois actée dès aujourd'hui en cas d'adaptation par l'usage.</sub>
+</details>
 
 <br>
 <br>
